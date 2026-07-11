@@ -1,0 +1,29 @@
+<Project Sdk="Aspire.AppHost.Sdk/13.4.6">
+
+  <ItemGroup>
+    <ProjectReference Include="..\gateway\Nexora.Gateway\Nexora.Gateway.csproj" />
+    <ProjectReference Include="..\workers\Nexora.TranscodeWorker\Nexora.TranscodeWorker.csproj" />
+    <ProjectReference Include="..\services\Identity\Nexora.Identity.Api\Nexora.Identity.Api.csproj" />
+    <ProjectReference Include="..\services\Catalog\Nexora.Catalog.Api\Nexora.Catalog.Api.csproj" />
+    <ProjectReference Include="..\services\Payments\Nexora.Payments.Api\Nexora.Payments.Api.csproj" />
+    <ProjectReference Include="..\services\Learning\Nexora.Learning.Api\Nexora.Learning.Api.csproj" />
+    <ProjectReference Include="..\services\Media\Nexora.Media.Api\Nexora.Media.Api.csproj" />
+    <ProjectReference Include="..\services\Chat\Nexora.Chat.Api\Nexora.Chat.Api.csproj" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Aspire.Hosting.JavaScript" Version="13.4.6" />
+    <PackageReference Include="Aspire.Hosting.PostgreSQL" Version="13.4.6" />
+    <PackageReference Include="Aspire.Hosting.RabbitMQ" Version="13.4.6" />
+    <PackageReference Include="Aspire.Hosting.Redis" Version="13.4.6" />
+  </ItemGroup>
+
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net10.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <UserSecretsId>ea35f243-b16f-4685-86ea-1c95ffbed10a</UserSecretsId>
+  </PropertyGroup>
+
+</Project>

@@ -1,0 +1,65 @@
+# ─────────────────────────────────────────────────────────────────────────────
+# Nexora LMS — .gitignore  (.NET 10 / Aspire backend + React 19 / Vite client)
+# ─────────────────────────────────────────────────────────────────────────────
+
+# ── SECRETS — NEVER commit (SECURITY.md S3/A6). Regenerate if ever staged. ──
+**/keys/
+*.pem
+*.pfx
+*.key
+.env
+.env.*
+!.env.example
+appsettings.*.Production.json
+appsettings.*.Local.json
+secrets.json
+
+# ── .NET build output ──
+[Bb]in/
+[Oo]bj/
+[Oo]ut/
+artifacts/
+*.dll
+*.exe
+*.pdb
+
+# ── .NET / Visual Studio / Rider user + tooling files ──
+.vs/
+.idea/
+*.user
+*.suo
+*.userprefs
+*.DotSettings.user
+
+# ── Test / coverage output ──
+[Tt]est[Rr]esults/
+*.trx
+*.coverage
+*.coveragexml
+
+# (EF Core Migrations/ folders are intentionally COMMITTED — do not ignore)
+
+# ── Node / React / Vite (client/) ──
+node_modules/
+dist/
+dist-ssr/
+.vite/
+*.local
+.eslintcache
+.turbo/
+coverage/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# ── Logs ──
+*.log
+logs/
+.claude/logs/
+
+# ── OS cruft ──
+.DS_Store
+Thumbs.db
+ehthumbs.db
+desktop.ini
